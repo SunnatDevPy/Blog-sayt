@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Yoqubov Sunnatulloh — Python-разработчик. Портфолио и контакты."
+    />
+    <title>Yoqubov Sunnatulloh — Python Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="logo" href="#">YS</a>
+      <nav class="nav">
+        <a href="#about">Обо мне</a>
+        <a href="#stack">Стек</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="hero-kicker">Привет, я</p>
+        <h1 class="hero-name">Yoqubov Sunnatulloh</h1>
+        <p class="hero-role">Python-разработчик</p>
+        <p class="hero-lead">
+          Пишу чистый и поддерживаемый код: API, автоматизация, данные и
+          инструменты для команды.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Связаться</a>
+          <a class="btn btn-ghost" href="#stack">Мой стек</a>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <h2 class="section-title">Обо мне</h2>
+        <div class="card about-card">
+          <p>
+            Я разрабатываю на <strong>Python</strong>: от скриптов и CLI до
+            сервисов и интеграций. Ценую понятную архитектуру, тесты и
+            документацию — так проще растить проект и работать в команде.
+          </p>
+          <p>
+            Открыт к проектам на бэкенде, автоматизации и работе с данными.
+          </p>
+        </div>
+      </section>
+
+      <section id="stack" class="section">
+        <h2 class="section-title">Стек и инструменты</h2>
+        <ul class="tags" aria-label="Технологии">
+          <li>Python</li>
+          <li>FastAPI / Django</li>
+          <li>PostgreSQL</li>
+          <li>Redis</li>
+          <li>Docker</li>
+          <li>Git</li>
+          <li>Linux</li>
+          <li>pytest</li>
+          <li>REST API</li>
+        </ul>
+      </section>
+
+      <section id="contact" class="section section-contact">
+        <h2 class="section-title">Контакты</h2>
+        <p class="contact-hint">
+          Замените ссылки ниже на свои — email, Telegram или GitHub.
+        </p>
+        <div class="contact-links">
+          <a class="contact-chip" href="mailto:you@example.com">Email</a>
+          <a
+            class="contact-chip"
+            href="https://github.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
+          <a
+            class="contact-chip"
+            href="https://t.me/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Telegram</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span id="year"></span> Yoqubov Sunnatulloh</span>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
